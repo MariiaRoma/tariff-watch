@@ -5,8 +5,8 @@
  * layers live updates on top on every scheduled run.
  */
 
-const DATA_VERSION = "2026-12-13";
-const DATA_LAST_SYNCED = "December 13, 2026";
+const DATA_VERSION = "2026-12-14";
+const DATA_LAST_SYNCED = "December 14, 2026";
 
 const TARIFF_DATA = [
   {
